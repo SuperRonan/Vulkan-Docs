@@ -252,14 +252,6 @@ branch of the member gitlab server.
         #define VK_BEGIN_ENUMERATION(enum_name, underlying_type) typedef underlying_type enum_name;
     #endif
 #endif</type>
-        <type category="define" requires="VK_USE_64_BIT_FLAGS_ENUMS" name="VK_DEFINE_ENUM_VALUE">
-#ifndef VK_DEFINE_ENUM_VALUE
-    #if VK_USE_64_BIT_FLAGS_ENUMS
-        #define VK_DEFINE_ENUM_VALUE(enum_name, value_name, value) value_name = value,
-    #else
-        #define VK_DEFINE_ENUM_VALUE(enum_name, value_name, value) static const enum_name value_name = value;
-    #endif
-#endif</type>
         <type category="define" requires="VK_USE_64_BIT_FLAGS_ENUMS" name="VK_END_ENUMERATION">
 #ifndef VK_END_ENUMERATION
     #if VK_USE_64_BIT_FLAGS_ENUMS
@@ -18188,7 +18180,6 @@ typedef void* <name>MTLSharedEvent_id</name>;
             <type name="VK_NULL_HANDLE"/>
             <type name="VK_USE_64_BIT_FLAGS_ENUMS"/>
             <type name="VK_BEGIN_ENUMERATION"/>
-            <type name="VK_DEFINE_ENUM_VALUE"/>
             <type name="VK_END_ENUMERATION"/>
         </require>
         <require comment="Fundamental types used by many commands and structures">

@@ -702,7 +702,7 @@ class OutputGenerator:
                             (numVal, strVal) = self.enumToValue(alias, True, bitwidth, True)
                         else:
                             self.logMsg('error', f'No such alias {strVal} for enum {name}')
-                    decl += f'VK_DEFINE_ENUM_VALUE({flagTypeName}, {name}, {strVal})\n'
+                    decl += f'    {name} = {strVal},\n'
 
                 if numVal is not None:
                     body += decl

@@ -339,7 +339,7 @@ current Vulkan headers with their project in this case.
 endif::VKSC_VERSION_1_0[]
 --
 
-[open,refpage='VK_BEGIN_ENUMERATION',desc='Begin the definition of an enumeration of constants with a specific underlying type.',type='defines', xrefs='VK_DEFINE_ENUM_VALUE VK_END_ENUMERATION']
+[open,refpage='VK_BEGIN_ENUMERATION',desc='Begin the definition of an enumeration of constants with a specific underlying type.',type='defines', xrefs='VK_END_ENUMERATION']
 --
 dname:VK_BEGIN_ENUMERATION begins the definition of an enumeration of constants with a specific underlying type.
 
@@ -349,7 +349,7 @@ include::{generated}/api/defines/VK_BEGIN_ENUMERATION.adoc[]
 ====
 The `{core_header}` header allows the dname:VK_BEGIN_ENUMERATION
 definition to be overridden by the application.
-Care must be taken to also override definitions of dname:VK_DEFINE_ENUM_VALUE and dname:VK_END_ENUMERATION accordingly.
+Care must be taken to also override definition of dname:VK_END_ENUMERATION accordingly.
 ====
 
 ifndef::VKSC_VERSION_1_0[]
@@ -367,35 +367,7 @@ current Vulkan headers with their project in this case.
 endif::VKSC_VERSION_1_0[]
 --
 
-[open,refpage='VK_DEFINE_ENUM_VALUE',desc='Define a enumeration value.',type='defines', xrefs='VK_BEGIN_ENUMERATION VK_END_ENUMERATION']
---
-dname:VK_DEFINE_ENUM_VALUE defines a enumeration value.
-
-include::{generated}/api/defines/VK_DEFINE_ENUM_VALUE.adoc[]
-
-[NOTE]
-====
-The `{core_header}` header allows the dname:VK_DEFINE_ENUM_VALUE
-definition to be overridden by the application.
-Care must be taken to also override definitions of dname:VK_BEGIN_ENUMERATION and dname:VK_END_ENUMERATION accordingly.
-====
-
-ifndef::VKSC_VERSION_1_0[]
-[NOTE]
-====
-This macro was introduced starting with the Vulkan 1.4.338 headers, and its
-availability can be checked at compile time by requiring
-`dname:VK_HEADER_VERSION >= 338`.
-
-It is not available if you are using older headers, such as may be shipped
-with an older Vulkan SDK.
-Developers requiring this functionality may wish to include a copy of the
-current Vulkan headers with their project in this case.
-====
-endif::VKSC_VERSION_1_0[]
---
-
-[open,refpage='VK_END_ENUMERATION',desc='Close the definition of an enumeration of constants.',type='defines', xrefs='VK_BEGIN_ENUMERATION VK_DEFINE_ENUM_VALUE']
+[open,refpage='VK_END_ENUMERATION',desc='Close the definition of an enumeration of constants.',type='defines', xrefs='VK_BEGIN_ENUMERATION']
 --
 dname:VK_END_ENUMERATION closes the definition of an enumeration of constants.
 
@@ -405,7 +377,7 @@ include::{generated}/api/defines/VK_END_ENUMERATION.adoc[]
 ====
 The `{core_header}` header allows the dname:VK_END_ENUMERATION
 definition to be overridden by the application.
-Care must be taken to also override definitions of dname:VK_BEGIN_ENUMERATION and dname:VK_DEFINE_ENUM_VALUE accordingly.
+Care must be taken to also override definition of dname:VK_BEGIN_ENUMERATION accordingly.
 ====
 
 ifndef::VKSC_VERSION_1_0[]
